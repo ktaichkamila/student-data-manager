@@ -1,0 +1,4 @@
+Students count:5
+ Top student: Chloe Dan 
+ Top score: 90.0
+ Average: 71.9
