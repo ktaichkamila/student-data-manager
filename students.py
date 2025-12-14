@@ -35,7 +35,7 @@ with file.open("r") as f:
         sum_score += float(row["score"])
         nb_of_students +=1
     avg = sum_score / nb_of_students
-    data[0][3]= avg
+    data[0]["result"]= avg
     print("The calculated average for the class is", avg)
     file_json.write_text(json.dumps(data,indent=4))  
     loaded = json.loads(file_json.read_text())
